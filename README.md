@@ -1,4 +1,4 @@
-[![Gradle Build](https://github.com/lucoodevcourse/hello-java/actions/workflows/gradle-build.yml/badge.svg)](https://github.com/lucoodevcourse/hello-java/actions/workflows/gradle-build.yml)
+.[![Gradle Build](https://github.com/lucoodevcourse/hello-java/actions/workflows/gradle-build.yml/badge.svg)](https://github.com/lucoodevcourse/hello-java/actions/workflows/gradle-build.yml)
 
 This build will always fail because it has two types of failing tests:
 
